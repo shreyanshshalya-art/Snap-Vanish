@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"><title>Snap Vanish</title></head>
+<body>
+  <header>
+    <div class="brand"><span class="dot"></span><b>Snap Vanish</b></div>
+    <label class="switch" title="Turn Snap Vanish on or off"><input type="checkbox" id="enabled"><span class="track"></span></label>
+  </header>
+  <div id="status" class="status">Checking this tab…</div>
+  <div class="row">
+    <button id="snap" class="primary">Snap now</button>
+    <button id="capture" class="ghost" title="Step out of view for a few seconds so the empty room is captured cleanly">Capture empty room</button>
+  </div>
+  <div class="field"><div class="lab"><span>Snap sensitivity</span><output id="sensO"></output></div>
+    <input type="range" id="sensitivity" min="1" max="10" step="1"><div class="hint"><span>Stricter</span><span>Easier to trigger</span></div></div>
+  <div class="field"><div class="lab"><span>Dust duration</span><output id="durO"></output></div>
+    <input type="range" id="duration" min="1.5" max="8" step="0.5"></div>
+  <div class="field"><div class="lab"><span>Dust direction</span></div>
+    <select id="direction">
+      <option value="right">Blow right</option><option value="left">Blow left</option><option value="up">Blow up</option>
+      <option value="upright">Up and right</option><option value="upleft">Up and left</option><option value="scatter">Scatter outward</option>
+    </select></div>
+  <div class="foot"><div>Shortcut: <b id="key">not set</b> · <a href="#" id="shortcuts">change</a></div>
+    <div class="priv">Everything runs on this computer. No video or audio leaves your browser.</div></div>
+  <script src="popup.js"></script>
+</body></html>
